@@ -1,0 +1,838 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wathrak</title>
+    <link
+      id="theme-favicon"
+      rel="icon"
+      type="image/svg+xml"
+      href="images/icons/avatar-favicon.svg"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,700&family=Nanum+Pen+Script&family=Space+Mono:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <nav class="scroll-spy" aria-label="Section navigation">
+        <span class="scroll-spy__line" aria-hidden="true"></span>
+        <button
+          class="scroll-spy__progress"
+          type="button"
+          role="slider"
+          aria-label="Page scroll progress"
+          aria-orientation="vertical"
+          aria-valuemin="0"
+          aria-valuemax="100"
+          aria-valuenow="0"
+        ></button>
+        <button
+          class="scroll-spy__dot"
+          type="button"
+          data-scroll-target="hero"
+          aria-label="Scroll to Hero"
+          aria-current="true"
+        >
+          <span class="scroll-spy__label">Hero</span>
+        </button>
+        <button
+          class="scroll-spy__dot"
+          type="button"
+          data-scroll-target="skills"
+          aria-label="Scroll to Skills"
+        >
+          <span class="scroll-spy__label">Skills</span>
+        </button>
+        <button
+          class="scroll-spy__dot"
+          type="button"
+          data-scroll-target="about"
+          aria-label="Scroll to About"
+        >
+          <span class="scroll-spy__label">About</span>
+        </button>
+        <span class="scroll-spy__work-node">
+          <button
+            class="scroll-spy__dot"
+            type="button"
+            data-scroll-target="work"
+            aria-label="Scroll to Work"
+          >
+            <span class="scroll-spy__label">Work</span>
+          </button>
+          <span class="scroll-spy__mini-group" role="group" aria-label="Work subsections">
+            <button
+              class="scroll-spy__dot scroll-spy__dot--mini"
+              type="button"
+              data-scroll-target="temple"
+              aria-label="Scroll to Temple on Wheels"
+            >
+              <span class="scroll-spy__label">Temple</span>
+            </button>
+            <button
+              class="scroll-spy__dot scroll-spy__dot--mini"
+              type="button"
+              data-scroll-target="amk"
+              aria-label="Scroll to AMK"
+            >
+              <span class="scroll-spy__label">AMK</span>
+            </button>
+            <button
+              class="scroll-spy__dot scroll-spy__dot--mini"
+              type="button"
+              data-scroll-target="oem"
+              aria-label="Scroll to Exam Management System"
+            >
+              <span class="scroll-spy__label">EMS</span>
+            </button>
+            <button
+              class="scroll-spy__dot scroll-spy__dot--mini"
+              type="button"
+              data-scroll-target="camai"
+              aria-label="Scroll to CAMAI"
+            >
+              <span class="scroll-spy__label">CAMAI</span>
+            </button>
+          </span>
+        </span>
+        <button
+          class="scroll-spy__dot"
+          type="button"
+          data-scroll-target="today"
+          aria-label="Scroll to Today"
+        >
+          <span class="scroll-spy__label">Today</span>
+        </button>
+        <button
+          class="scroll-spy__dot"
+          type="button"
+          data-scroll-target="contact"
+          aria-label="Scroll to Contact"
+        >
+          <span class="scroll-spy__label">Contact</span>
+        </button>
+      </nav>
+      <button
+        class="theme-toggle"
+        type="button"
+        aria-label="Switch to light mode"
+        aria-pressed="false"
+      >
+        <span class="theme-toggle__track" aria-hidden="true">
+          <span class="theme-toggle__thumb"></span>
+        </span>
+        <span class="theme-toggle__text">Light</span>
+      </button>
+      <a
+        class="telegram-float"
+        href="https://t.me/Wathrak"
+        target="_blank"
+        rel="noreferrer"
+        aria-label="Open Telegram"
+      >
+        <span class="telegram-float__text" aria-hidden="true">
+          Get in touch... 
+        </span>
+        <img src="images/icons/Telegram_logo.svg" alt="" aria-hidden="true" />
+      </a>
+
+      <header class="section hero reveal" id="hero" data-spy-section="hero">
+        <div class="avatar" aria-hidden="true">
+          <span class="avatar-face"></span>
+        </div>
+        <h1>Hi. I'm Wathrak.<br />A Web Developer.</h1>
+        <svg class="squiggle" viewBox="0 0 724 137" aria-hidden="true">
+          <path
+            d="M1 58C36 4 139 4 137 72C136 111 197 91 197 45C197 0 319 0 321 70C322 112 383 105 377 57C371 8 485 -9 502 52C518 113 573 112 577 68C584 -2 680 14 723 55"
+            stroke="#a981fe"
+          />
+        </svg>
+      </header>
+
+      <main>
+        <section
+          class="section skills reveal"
+          id="skills"
+          data-spy-section="skills"
+          aria-labelledby="skills-title"
+        >
+          <h2 class="section-title" id="skills-title">Skills</h2>
+          <div class="skill-list" aria-label="Technical skills">
+            <div class="skill-item">
+              <span class="skill-pill">Full-Stack Dev</span>
+            </div>
+            
+            <div class="skill-item">
+              <span class="skill-pill">System Optimization</span>
+            </div>
+            <div class="skill-item">
+              <span class="skill-pill">Database Architecture</span>
+            </div>
+            <div class="skill-item">
+              <span class="skill-pill">Agile Dev</span>
+            </div>
+            <div class="skill-item">
+              <span class="skill-pill">Responsive UI/UX</span>
+            </div>
+            <div class="skill-item">
+              <span class="skill-pill">API Integration</span>
+            </div>
+            <div class="skill-item">
+              <span class="skill-pill">Cloud Computing</span>
+            </div>
+            <div class="skill-item">
+              <span class="skill-pill">Security &amp; DevOps</span>
+            </div>
+          </div>
+          <svg class="squiggle" viewBox="0 0 360 454" aria-hidden="true">
+            <path
+              d="M272 1C342 58 282 113 181 145C38 190 3 192 101 235C181 270 18 260 38 381C45 421 63 446 78 453"
+              stroke="url(#skillLine)"
+            />
+            <defs>
+              <linearGradient id="skillLine" x1="0" x2="360" y1="0" y2="454">
+                <stop stop-color="#fbae96" />
+                <stop offset="0.5" stop-color="#dba6f4" />
+                <stop offset="1" stop-color="#a981fe" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </section>
+
+        <section
+          class="section journey-intro reveal"
+          id="about"
+          data-spy-section="about"
+          aria-labelledby="journey-title"
+        >
+          <div class="journey-title">
+            <span class="stars" aria-hidden="true"></span>
+            <h2 class="section-title" id="journey-title">My Coding Journey</h2>
+            <span class="stars" aria-hidden="true"></span>
+          </div>
+          <div class="intro-grid">
+            <p class="quote intro-quote grad-sky">
+              I started my coding journey diving into engineering and code back in 2021
+            </p>
+            <div>
+              <svg class="arrow intro-arrow" viewBox="0 0 430 414" aria-hidden="true">
+                <path d="M196 1C266 176 205 296 95 360" />
+                <path d="M96 360L122 352M96 360L108 335" />
+              </svg>
+            </div>
+            <p class="caption grad-sky">
+              I fell in love with tech after discovering how lines of code could
+              automate the boring stuff. Since then, I've been obsessed
+              with building scalable systems and optimization.
+            </p>
+          </div>
+        </section>
+
+        <section
+          class="work-section reveal"
+          data-spy-section="about"
+          aria-labelledby="university-title"
+        >
+          <div class="work-inner">
+            <div class="media-collage campus-showcase inline-style-1">
+              <figure class="photo-card campus-photo campus-photo-ifl inline-style-2">
+                <img src="images/university/ifl.JPG" alt="University Photo" />
+                <figcaption class="photo-label">IFL - 2025</figcaption>
+              </figure>
+              <figure class="photo-card campus-photo campus-photo-itc">
+                <img src="images/university/itc.jpg" alt="Institute of Technology of Cambodia campus" />
+                <figcaption class="photo-label">ITC - 2026</figcaption>
+              </figure>
+              <!-- <svg
+                class="arrow inline-style-3"
+                viewBox="0 0 220 230"
+                aria-hidden="true"
+              >
+                <path d="M75 1C48 80 69 156 150 210" />
+              </svg>
+              <p class="quote grad-sky inline-style-4">that's me!</p> -->
+            </div>
+            <article class="work-copy">
+              <header>
+                <h2 class="work-title grad-sky" id="university-title">
+                  University
+                </h2>
+                <p class="work-date grad-sky">2021 - 2026</p>
+              </header>
+              <div class="body-bold">
+                <p>
+                  I started studying Computer Science at ITC, while
+                  simultaneously pursuing my English Degree at IFL. Dual-Degree
+                  life was a wild ride!
+                </p>
+                <p>
+                  In my early years, I explored different frameworks, deep-dived
+                  into backend logic, and fell in love with modern frontend
+                  tools.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section
+          class="work-section reveal"
+          data-spy-section="about"
+          aria-labelledby="bootcamps-title"
+        >
+          <div class="interlude">
+            <p class="quote grad-mint">
+              This is my chance to implement my coding skill in the real world
+            </p>
+            <svg
+              class="arrow inline-style-6"
+              viewBox="0 0 573 501"
+              aria-hidden="true"
+            >
+              <path d="M489 1C624 124 468 226 231 278C79 311 19 355 1 444" />
+              <path d="M1 444L30 430M1 444L16 414" />
+            </svg>
+
+            <span class="sticker inline-style-5" aria-hidden="true">))</span>
+          </div>
+          <div class="work-inner reverse">
+            <article class="work-copy">
+              <header>
+                <h2 class="work-title grad-mint" id="bootcamps-title">
+                  Bootcamps &amp;<br />Communities
+                </h2>
+                <p class="work-date grad-mint">2024 - 2025</p>
+              </header>
+              <div class="body-bold">
+                <p>
+                  I was selected for the Techpreneur Bootcamp where I got to
+                  pitch tech startup ideas to industry mentors.
+                </p>
+                <p>
+                  We loved taking on ideations and tackling weekly coding challenges and real business-oriented
+                  projects.
+                </p>
+              </div>
+            </article>
+            <div class="media-collage inline-style-7">
+              <figure class="photo-card inline-style-8">
+                <img
+                  src="images/university/ideation.jpg"
+                  alt="Bootcamp Photo"
+                />
+                <figcaption class="photo-label">Ideation Challenge</figcaption>
+              </figure>
+              <figure class="photo-card inline-style-9">
+                <img
+                  src="images/university/bootcamp.jpg"
+                  alt="Community project placeholder"
+                />
+                <figcaption class="photo-label">Techpreneur - 2024</figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="work-section reveal"
+          id="work"
+          data-spy-section="work"
+          aria-labelledby="eventura-title"
+        >
+          <div class="interlude right">
+            <!-- <p class="caption grad-sunset inline-style-10">
+              Eventura connects event discovery, joining, volunteer
+              applications, and organizer reporting in one platform.
+            </p> -->
+            <p class="quote grad-sky inline-style-11">
+              I turned event operations into a cleaner digital workflow.
+            </p>
+            <svg
+              class="arrow inline-style-12"
+              viewBox="0 0 537 509"
+              aria-hidden="true"
+            >
+              <path d="M438 1C330 72 365 162 230 225C104 284 116 375 1 452" />
+              <path d="M1 452L31 447M1 452L22 427" />
+            </svg>
+          </div>
+          <div class="work-inner">
+            <div class="media-collage eventura-showcase">
+              <figure class="eventura-device eventura-device-main">
+                <img
+                  src="images/eventura/Rectangle-1.png"
+                  alt="Eventura event details screen shown on a laptop"
+                />
+                <figcaption class="photo-label">Event detail</figcaption>
+              </figure>
+              <figure class="eventura-device eventura-device-secondary">
+                <img
+                  src="images/eventura/Rectangle.png"
+                  alt="Eventura organizer dashboard shown on a laptop"
+                />
+                <figcaption class="photo-label">Admin dashboard</figcaption>
+              </figure>
+              <span class="postit inline-style-63">Prisma</span>
+              <span class="postit inline-style-64">MinIO</span>
+            </div>
+            <article class="work-copy">
+              <header>
+                <h2 class="work-title grad-sunset" id="eventura-title">
+                  Eventura
+                </h2>
+                <p class="work-date grad-sunset">May 2025</p>
+              </header>
+              <div class="body-bold">
+                <p>
+                  I built
+                  <span class="gradient-text grad-sunset">Eventura</span>, an
+                  event management system for discovering events, joining them,
+                  and handling volunteer recruitment.
+                </p>
+                <p>
+                  I designed the PostgreSQL data model with Prisma, integrated
+                  MinIO cloud storage, and built dashboards for tracking event
+                  activity.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section
+          class="work-section reveal"
+          id="temple"
+          data-spy-section="temple"
+          aria-labelledby="temple-title"
+        >
+          <div class="interlude right">
+            <p class="quote grad-lima">
+              At that time I started a new mobile app project.
+            </p>
+            <svg
+              class="arrow inline-style-19"
+              viewBox="0 0 582 550"
+              aria-hidden="true"
+            >
+              <path
+                d="M474 1C401 75 475 146 380 210C283 275 268 352 164 405C83 446 40 487 1 548"
+              />
+            </svg>
+          </div>
+          <div class="temple-grid">
+            <div class="media-collage inline-style-20">
+              <figure class="photo-card phone-screen-card inline-style-21">
+                <img
+                  src="images/temple-on-wheel/login.png"
+                  alt="Temple on Wheels login screen"
+                />
+                <figcaption class="photo-label">Login screen</figcaption>
+              </figure>
+            </div>
+            <article class="work-copy">
+              <header>
+                <h2 class="work-title grad-lima" id="temple-title">
+                  Temple on Wheels
+                </h2>
+                <p class="work-date grad-lima">June 2025</p>
+              </header>
+              <div class="body-bold">
+                <p>
+                  I wanted to push past just web apps. I built 'Temple on
+                  Wheels' using Flutter for an ebike rental and digital
+                  tour guide experience in Siem Reap.
+                </p>
+              </div>
+            </article>
+            <div class="media-collage inline-style-24">
+              <figure class="photo-card phone-screen-card inline-style-25">
+                <img
+                  src="images/temple-on-wheel/home.png"
+                  alt="Temple on Wheels home screen"
+                />
+                <figcaption class="photo-label">Home screen</figcaption>
+              </figure>
+              <figure class="photo-card phone-screen-card inline-style-62">
+                <img
+                  src="images/temple-on-wheel/explore.png"
+                  alt="Temple on Wheels explore screen"
+                />
+                <figcaption class="photo-label">Explore</figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="work-section reveal"
+          id="amk"
+          data-spy-section="amk"
+          aria-labelledby="amk-title"
+        >
+          <div class="work-inner">
+            <div class="media-collage inline-style-27">
+              <figure class="photo-card inline-style-29">
+                <img
+                  src="images/amk/group.png"
+                  alt="AMK internship group photo"
+                />
+                <figcaption class="photo-label">Team</figcaption>
+              </figure>
+              <figure class="photo-card inline-style-30">
+                <img
+                  src="images/amk/search.png"
+                  alt="AMK smart search project screen"
+                />
+                <figcaption class="photo-label">Smart search</figcaption>
+              </figure>
+              <figure class="photo-card inline-style-28">
+                <img
+                  src="images/amk/convert.png"
+                  alt="AMK document conversion project screen"
+                />
+                <figcaption class="photo-label">Document convert</figcaption>
+              </figure>
+              <span class="postit inline-style-65">Award</span>
+            </div>
+            <article class="work-copy">
+              <header>
+                <h2 class="work-title grad-grape" id="amk-title">
+                  AMK
+                </h2>
+                <p class="work-date grad-grape">Jul - Sep 2025</p>
+              </header>
+              <div class="body-bold">
+                <p>
+                  AMK gave me the opportunity to work in a fast paced
+                  environment.
+                </p>
+                <p>
+                  I developed their frontend interface for dynamic document
+                  search and
+                  <span class="gradient-text grad-grape"
+                    >AI Chatbot System</span
+                  >
+                  using Next.js, integrating APIs.
+                </p>
+                <p>
+                  It was a huge milestone. The smart search system even ended up
+                  winning the
+                  <span class="gradient-text grad-grape"
+                    >AMK Technology Solution Award!</span
+                  >
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section
+          class="work-section reveal"
+          id="oem"
+          data-spy-section="oem"
+          aria-labelledby="oem-title"
+        >
+          <div class="interlude">
+            <p class="quote grad-strawberry inline-style-32">
+              I'm obsessed with design systems
+            </p>
+            <span class="sticker inline-style-33" aria-hidden="true">///</span>
+            <svg
+              class="arrow inline-style-34"
+              viewBox="0 0 640 433"
+              aria-hidden="true"
+            >
+              <path d="M535 1C510 170 400 210 225 190C90 176 22 250 1 388" />
+              <path d="M1 388L28 367M1 388L9 354" />
+            </svg>
+          </div>
+          <div class="work-inner reverse">
+            <article class="work-copy">
+              <header>
+                <h2 class="work-title grad-strawberry" id="oem-title">
+                  <br />EMS
+                </h2>
+                <p class="work-date grad-strawberry">Jan 2026</p>
+              </header>
+              <div class="body-bold">
+                <p>
+                  I designed and built the full-stack architecture for an
+                  <span class="gradient-text grad-strawberry"
+                    >Exam Management System</span
+                  >
+                  streamlining university examinations.
+                </p>
+                <p>
+                  I handled everything from the initial requirement analysis and
+                  UI/UX design to backend implementation and database
+                  optimization.
+                </p>
+              </div>
+              <p class="callout">
+                The system works seamlessly, allowing thousands of students to take exams each semester.
+              </p>
+            </article>
+            <div class="media-collage ems-showcase inline-style-35">
+              <figure class="photo-card ems-device inline-style-36">
+                <img
+                  src="images/exam-management-system/subject.png"
+                  alt="EMS subjects management screen shown in a laptop frame"
+                />
+                <figcaption class="photo-label">Subject catalog</figcaption>
+              </figure>
+              <figure class="photo-card ems-device inline-style-37">
+                <img
+                  src="images/exam-management-system/transcript.png"
+                  alt="EMS student transcript screen shown in a tablet frame"
+                />
+                <figcaption class="photo-label">Transcript portal</figcaption>
+              </figure>
+              <span class="postit inline-style-66">Full<br />Stack</span>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="work-section reveal"
+          id="camai"
+          data-spy-section="camai"
+          aria-labelledby="camai-title"
+        >
+          <div class="interlude right">
+            <p class="quote grad-sky">I worked a lot on the development process</p>
+            <span class="sticker inline-style-42" aria-hidden="true">:)</span>
+            <svg
+              class="arrow inline-style-43"
+              viewBox="0 0 353 490"
+              aria-hidden="true"
+            >
+              <path
+                d="M118 1C220 75 193 153 112 145C16 136 29 33 156 92C311 164 303 305 1 421"
+              />
+              <path d="M1 421L29 403M1 421L11 391" />
+            </svg>
+          </div>
+          <div class="work-inner">
+            <div class="media-collage inline-style-44">
+              <figure class="photo-card inline-style-45">
+                <img
+                  src="images/rtc/system_architecture_poster.png"
+                  alt="CAMAI RTC agile delivery and system architecture poster"
+                />
+                <figcaption class="photo-label">Agile delivery</figcaption>
+              </figure>
+              <div class="camai-rtc-card inline-style-46">
+                <figure
+                  class="photo-card"
+                  role="button"
+                  tabindex="0"
+                  aria-label="Preview RTC Website image"
+                  data-preview-src="images/rtc/rtc-kampot.png"
+                >
+                  <img
+                    src="images/rtc/rtc-kampot.png"
+                    alt="CAMAI RTC platform module map poster"
+                  />
+                </figure>
+                <span class="photo-label camai-rtc-label">RTC Website</span>
+              </div>
+              <span class="postit inline-style-47">Goals</span>
+              <span class="postit inline-style-48">Design<br />Methods</span>
+              <span class="postit inline-style-49">Design<br />System</span>
+              <!-- <span class="button-chip">Button</span> -->
+            </div>
+            <article class="work-copy">
+              <header>
+                <h2 class="work-title grad-sky" id="camai-title">CAMAI</h2>
+                <p class="work-date grad-sky">Feb &mdash; June 2026</p>
+              </header>
+              <div class="body-bold">
+                <p>
+                  CAMAI gave me the opportunity to contribute to developing a massive project from
+                  as a team, building RTC, a comprehensive
+                  <span class="gradient-text grad-sky"
+                    >School Management Information System.</span
+                  >
+                </p>
+                <p>
+                  I got to handle the entire architecture and implementation
+                  using Laravel and Vue.js in an agile Scrum environment.
+                </p>
+              </div>
+            </article>
+          </div>
+
+        <section class="work-section reveal" data-spy-section="work">
+          <div class="interlude right">
+            <p class="quote grad-sky">I'm improving my engineering skills</p>
+            <svg
+              class="arrow inline-style-53"
+              viewBox="0 0 362 712"
+              aria-hidden="true"
+            >
+              <path
+                d="M1 1C102 81 133 163 62 236C4 296 60 365 186 397C341 435 413 541 257 710"
+              />
+            </svg>
+          </div>
+        </section>
+
+        <section
+          class="section reveal"
+          id="today"
+          data-spy-section="today"
+          aria-labelledby="today-title"
+        >
+          <div class="today">
+            <article class="today-copy">
+              <h2 class="work-title grad-grape" id="today-title">Today</h2>
+              <p class="body-bold">
+                Open to freelance and remote work. 
+                I enjoy building things from scratch just as much as jumping into an existing project.
+              </p>
+              <div class="media-collage inline-style-54">
+                <figure class="photo-card inline-style-55">
+                  <img
+                    src="https://placehold.co/168x210/ffffff/000000?text=Cat"
+                    alt="Cat placeholder"
+                  />
+                </figure>
+                <figure class="photo-card inline-style-56">
+                  <img
+                    src="https://placehold.co/176x220/ffe598/000000?text=Cat"
+                    alt="Second cat placeholder"
+                  />
+                </figure>
+                <figure class="photo-card inline-style-57">
+                  <img
+                    src="https://placehold.co/168x210/fcfafa/000000?text=Cat"
+                    alt="Third cat placeholder"
+                  />
+                </figure>
+              </div>
+            </article>
+            <div class="media-collage inline-style-58">
+              <span class="stars inline-style-59" aria-hidden="true"></span>
+              <figure class="photo-card inline-style-60">
+                <img
+                  src="https://placehold.co/368x484/82b4ff/000000?text=Landscape"
+                  alt="Landscape placeholder"
+                />
+              </figure>
+              <figure class="photo-card inline-style-61">
+                <img
+                  src="https://placehold.co/384x468/a9fe81/000000?text=Trail"
+                  alt="Forest trail placeholder"
+                />
+              </figure>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer
+        class="section contact reveal"
+        id="contact"
+        data-spy-section="contact"
+      >
+        <svg class="squiggle" viewBox="0 0 724 137" aria-hidden="true">
+          <path
+            d="M1 58C36 4 139 4 137 72C136 111 197 91 197 45C197 0 319 0 321 70C322 112 383 105 377 57C371 8 485 -9 502 52C518 113 573 112 577 68C584 -2 680 14 723 55"
+            stroke="url(#footerLine)"
+          />
+          <defs>
+            <linearGradient id="footerLine" x1="0" x2="724" y1="0" y2="137">
+              <stop stop-color="#c0f0ff" />
+              <stop offset="1" stop-color="#a9fe81" />
+            </linearGradient>
+          </defs>
+        </svg>
+        <div class="contact-grid">
+          <article class="contact-card">
+            <img
+              class="icon"
+              src="images/icons/linkedin-app-icon.svg"
+              alt=""
+              aria-hidden="true"
+            />
+            <p class="contact-copy">
+              <span>Contact me on</span>
+              <a
+                class="footer-link grad-mint"
+                href="https://www.linkedin.com/in/cheawathrak-yim-b16277348/"
+                target="_blank"
+                rel="noreferrer"
+                >LinkedIn</a
+              >
+            </p>
+          </article>
+          <article class="contact-card">
+            <span class="theme-icon-stack" aria-hidden="true">
+              <img
+                class="icon theme-icon theme-icon--dark"
+                src="images/icons/github-white-icon.svg"
+                alt=""
+              />
+              <img
+                class="icon theme-icon theme-icon--light"
+                src="images/icons/github-icon.svg"
+                alt=""
+              />
+            </span>
+            <p class="contact-copy">
+              <span>
+                Visit my page on
+              </span>
+              <a
+                class="footer-link grad-grape"
+                href="https://github.com/Wathrak"
+                target="_blank"
+                rel="noreferrer"
+                >Github</a
+              >
+            </p>
+          </article>
+          <article class="contact-card">
+            <img
+              class="icon"
+              src="images/icons/resume_icon.png"
+              alt=""
+              aria-hidden="true"
+            />
+            <p class="contact-copy">
+              <span>Check out my</span>
+              <a
+                class="footer-link grad-sky"
+                href="my_resume.pdf"
+                target="_blank"
+                rel="noreferrer"
+                >Resume</a
+              >
+            </p>
+          </article>
+        </div>
+      </footer>
+    </div>
+
+    <div
+      class="image-preview-modal"
+      role="dialog"
+      aria-modal="false"
+      aria-hidden="true"
+      aria-label="Image preview"
+    >
+      <figure class="image-preview-modal__content">
+        <img class="image-preview-modal__image" alt="" />
+        <figcaption class="image-preview-modal__caption"></figcaption>
+      </figure>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
